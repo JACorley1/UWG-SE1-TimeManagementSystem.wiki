@@ -1,5 +1,5 @@
 # Use Case Diagram
-[[/images/use-case-diagram.jpeg|Rough Whiteboard Snapshot]]
+![Rough Whiteboard Snapshot](https://github.com/JACorley1/UWG-SE1-TimeManagementSystem/blob/master/images/use-case-diagram.jpeg)
 
 # Use Case Scenarios
 
