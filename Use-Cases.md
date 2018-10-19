@@ -1,5 +1,5 @@
 # Use Case Diagram
-![Rough Whiteboard Snapshot](https://drive.google.com/file/d/19zgOM_-jI6GlCn318ObFrfye01u5LtHE/view?usp=sharing)
+![Rough Whiteboard Snapshot](https://drive.google.com/drive/u/1/folders/1w4LYUfprAcoRXX8ZDb5iQVagePST5Zk3?ogsrc=32)
 
 # Use Case Scenarios
 
