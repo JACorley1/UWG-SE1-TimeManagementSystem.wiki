@@ -19,17 +19,18 @@ Create Event Interface is Open.
 6. System adds event
 7. System **updates availability**
 
+**User Does Not Confirm Event** 
+<ol start="5">
+  <li>User cancels event add</li>
+  <li>System discards event information</li>
+  <li>System exits the Create Event Interface</li>
+</ol>
+
 **Invalid/Missing Information**
 1. User inputs some invalid (incorrect or missing) information for event
 2. User submits information
 3. System indicates all invalid information
 4. System returns user to Create Event Interface
-
-**User Does Not Confirm Event** 
-{:start="5"}
-5. User cancels event add
-6. System discards event information
-7. System exits the Create Event Interface
 
 ## Delete Event
 ### Context 
