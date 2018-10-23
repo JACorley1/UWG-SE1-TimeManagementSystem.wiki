@@ -26,6 +26,12 @@ Create Event Interface is Open.
 4. System returns user to Create Event Interface
 
 **User Does Not Confirm Event** 
+1. User inputs all valid information for event
+2. User submits information
+3. System presents preview of event
+* indicate all user information
+* indicate any conflicting events
+4. System requests user confirmation
 5. User cancels event add
 6. System discards event information
 7. System exits the Create Event Interface
