@@ -20,15 +20,15 @@ Create Event Interface is Open.
 7. System **updates availability**
 
 **Invalid/Missing Information**
-A1. User inputs some invalid (incorrect or missing) information for event
-A2. User submits information
-A3. System indicates all invalid information
-A4. System returns user to Create Event Interface
+1. User inputs some invalid (incorrect or missing) information for event
+2. User submits information
+3. System indicates all invalid information
+4. System returns user to Create Event Interface
 
 **User Does Not Confirm Event** 
-A5. User cancels event add
-A6. System discards event information
-A7. System exits the Create Event Interface
+5. User cancels event add
+6. System discards event information
+7. System exits the Create Event Interface
 
 ## Delete Event
 ### Context 
