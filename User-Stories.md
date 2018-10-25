@@ -1,21 +1,3 @@
-# Friend Availability
-As a friend, I want to be able to check availability of my friends, so that I can plan events with friends.
-
-## Acceptance Tests
-TODO
-
-# Friend Check-ups
-As a friend, I want to be able to check-up on my friends, so that I can encourage them to stay focused and avoid distractions.
-
-## Acceptance Tests
-TODO
-
-# System Check-ups
-As a user, I want the system to check with me on my progress/status, so that I stay focused and avoid distractions.
-
-## Acceptance Tests
-TODO
-
 # Standard Events
 As a user, I want assistance with standard events, so that I can plan for upcoming commitments.
 
@@ -35,18 +17,6 @@ Standard Event will have the following information:
 3. Given the start-time is a past time; all required information is provided; and all provided information (other than start-time) is correct, when a standard event is created, then a warning is provided and user is prompted to confirm before storing the event and updating availability
 4. Given a warning is provided for a past start-time (see AT3 above), when the user confirms the event, then the event is created and availability is updated
 5. Given a warning is provided for a past start-time (see AT3 above), when the user rejects the event, then the event information is presented to the user and the user is allowed to edit the event further; the event is not stored; and availability is not updated
-
-# Recurring Events
-As a user, I want assistance with recurring events, so that I can plan for recurring commitments.
-
-## Acceptance Tests
-TODO
-
-# Time-Flexible Events
-As a user, I want assistance managing time-flexible tasks, so that I avoid procrastinating on tasks without fixed timelines.
-
-## Acceptance Tests
-TODO
 
 # Upcoming Event Reminder
 As a user, I want to be reminded of upcoming events, so that I don't miss events and can plan/prepare as needed.
@@ -71,6 +41,36 @@ _How do we determine which events are upcoming when generating reminders based o
 3. Given that I have a large number of events upcoming, when the system generates reminders, then I should get a summary notification referring to all upcoming events and not include events that are not upcoming.
 4. Given that the number of times per day to generate activity based reminders is >= 1, when the user updates the number of times per day to generate activity based reminders, then the following day should use the updated cap for activity-based reminders and the current day should still use the prior cap.
 5. Given that the number of times per day to generate activity based reminders is < 1, when the user updates the number of times per day to generate activity based reminders, then the system should generate a descriptive error message and continue using the prior number of times per day.
+
+# Friend Availability
+As a friend, I want to be able to check availability of my friends, so that I can plan events with friends.
+
+## Acceptance Tests
+TODO
+
+# Friend Check-ups
+As a friend, I want to be able to check-up on my friends, so that I can encourage them to stay focused and avoid distractions.
+
+## Acceptance Tests
+TODO
+
+# System Check-ups
+As a user, I want the system to check with me on my progress/status, so that I stay focused and avoid distractions.
+
+## Acceptance Tests
+TODO
+
+# Recurring Events
+As a user, I want assistance with recurring events, so that I can plan for recurring commitments.
+
+## Acceptance Tests
+TODO
+
+# Time-Flexible Events
+As a user, I want assistance managing time-flexible tasks, so that I avoid procrastinating on tasks without fixed timelines.
+
+## Acceptance Tests
+TODO
 
 ### Timer-Based Reminders
 TODO
