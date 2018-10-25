@@ -1,1 +1,1 @@
-TODO
+![Class Diagram](https://github.com/JACorley1/UWG-SE1-TimeManagementSystem/blob/master/images/class-diagram.jpg)
