@@ -16,6 +16,26 @@ As a user, I want the system to check with me on my progress/status, so that I s
 ## Acceptance Tests
 TODO
 
+# Standard Events
+As a user, I want assistance with standard events, so that I can plan for upcoming commitments.
+
+## Criteria
+Standard Event will have the following information:
+* name (optional): freeform, number of characters in name < 60
+* start-time (required): warn if start-time already past
+* end-time (required): must be after start time
+* location (optional): freeform
+* description (optional): freeform
+* attendees (optional): list of names
+* visibility (required): must be one of public, private, friends-only
+
+## Acceptance Tests
+1. Given valid information is provided, when a standard event is created, the event is stored and availability is updated
+2. Given some required information is missing or some provided information is invalid, when a standard event is created, the user is provided a warning and all information provided is presented to the user; the event is not stored; and availability is not updated
+3. Given the start-time is a past time; all required information is provided; and all provided information (other than start-time) is correct, when a standard event is created, then a warning is provided and user is prompted to confirm before storing the event and updating availability
+4. Given a warning is provided for a past start-time (see AT3 above), when the user confirms the event, then the event is created and availability is updated
+5. Given a warning is provided for a past start-time (see AT3 above), when the user rejects the event, then the event information is presented to the user and the user is allowed to edit the event further; the event is not stored; and availability is not updated
+
 # Recurring Events
 As a user, I want assistance with recurring events, so that I can plan for recurring commitments.
 
